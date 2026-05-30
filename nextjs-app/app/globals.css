@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { background: #f5f8fc; color: #0f172a; font-family: Inter, system-ui, sans-serif; }
+
+.card { @apply bg-white rounded-xl border border-slate-200 shadow-sm; }
+.badge { @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium; }
+.btn-primary { @apply inline-flex items-center gap-2 bg-brand hover:bg-brand-dark text-white px-4 py-2 rounded-lg text-sm font-medium transition; }
+.btn-ghost { @apply inline-flex items-center gap-2 border border-slate-200 hover:bg-brand-light hover:border-brand/30 px-3 py-2 rounded-lg text-sm; }
+.input { @apply w-full border border-slate-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand; }
